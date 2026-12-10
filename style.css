@@ -1,0 +1,60 @@
+body{
+    font-family: sans-serif;
+    background-color: rgb(63, 6, 6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.login{
+    padding: 40px;
+    width: 350px;
+    background-color: rgb(252, 156, 139);
+    border-radius: 10%;
+}
+.login input[type="text"],
+.login input[type="password"]{
+    padding: 10px;
+    margin: 20px;
+    width: 95%;
+    border-radius: 8px;
+    outline: none;
+    border: 1px solid black;    
+}
+.login button{
+    padding: 10px;
+    margin-top: 5px;
+    width: 15%;
+    background-color: rgb(134, 0, 0);
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+}
+.signup{
+    padding: 40px;
+    width: 350px;
+    background-color: rgb(252, 156, 139);
+    border-radius: 10%;
+}
+.signup input[type="text"],
+.signup input[type="password"]{
+    padding: 10px;
+    margin: 20px;
+    width: 95%;
+    border-radius: 8px;
+    outline: none;
+    border: 1px solid black;    
+}
+.signup button{
+    padding: 10px;
+    margin-top: 5px;
+    width: 20%;
+    background-color: rgb(134, 0, 0);
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+}
